@@ -1,1 +1,1 @@
-![fdfdf](https://github.com/EUDAT-GEF/GEF/blob/master/webui/app/images/color-line.jpg?raw=true)Welcome to the GEF wiki!
+![line](https://github.com/EUDAT-GEF/GEF/blob/master/webui/app/images/color-line.jpg?raw=true)Welcome to the GEF wiki!
