@@ -2,7 +2,7 @@
 
 ## Introduction
 
-Climate scientists are pursuing finer physical processes and parameterizations in their Earth System Models and require increased grid resolutions for the area covered by their climate experiments. This means they are in need of an infrastructure that is capable of coping with the anticipated massive data volumes and can perform a larger number of computations per time unit. 
+Numerical climate scientists are pursuing finer physical processes and parameterizations in their Earth System Models and require increased grid resolutions for the area covered by their climate experiments. This means they are in need of an infrastructure that is capable of coping with the anticipated massive data volumes and can perform a larger number of computations per time unit. 
 State-of-the-art supercomputing facilities are harnessed to meet the needs for ever increasing computational power. Increasing global grid resolutions allow climate scientists to study the effects of smaller-scale physical processes on the earth system and its climate. An increasing number of grid vertices also means a rising amount of model output data that needs to be post-processed to extract information from it. A widely popular format for array-oriented scientific data is the Network Common Data Form (NetCDF) data format family. The following scientific use case is an example of an analysis that was performed on data extracted from raw model output data in NetCDF using the [Climate Data Operators](https://code.mpimet.mpg.de/projects/cdo/) (CDOs) post-processing software.
  
 ## Scientific Context
