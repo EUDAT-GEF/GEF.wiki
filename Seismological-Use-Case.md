@@ -1,4 +1,4 @@
-# Seismological Use Case – Computing Features of Seismic Waveform Data
+# Computing Features of Seismic Waveform Data
 
 ## Introduction
 
