@@ -1,4 +1,9 @@
-## Objectives
+## Introduction
+### Background
+For several centuries, Natural History Collection (NHC) institutes (i.e. museums and botanical garden) accross the world have been responsible for preserving the physical copies of herbaria. These herbaria are collections of plants sticked on a sheet with annotations that describe a given specimen. Each herbarium specimen has been collected, carefully prepared and annotated by botanists.
+
+
+### Objectives
 
 The two core objectives of the Herbadrop data pilot are:
 
