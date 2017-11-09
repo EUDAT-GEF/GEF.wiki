@@ -2,7 +2,7 @@
 
 ## Introduction
 
-Seismology is witnessing a dramatic increase in the data volumes produced by dense networks of sensors globally deployed. To help to cope effectively with this wealth of data seismological data centres offer advanced services for data discovery, access and analysis. One such services is WFCatalog [Trani et al] that provides programmatic access to metadata and features derived from seismological primary data, i.e. seismic waveforms. Those features support better discovery of datasets, automatic processing of seismological data and generation of products.
+Seismology is witnessing a dramatic increase in the data volumes produced by dense networks of sensors globally deployed. To help to cope effectively with this wealth of data seismological data centres offer advanced services for data discovery, access and analysis. One such services is WFCatalog (see reference below) that provides programmatic access to metadata and features derived from seismological primary data, i.e. seismic waveforms. Those features support better discovery of datasets, automatic processing of seismological data and generation of products.
  
 ## Scientific Context
 
