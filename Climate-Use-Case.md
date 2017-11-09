@@ -1,4 +1,4 @@
-# Climate Use Case – Processing of NetCDF Data with the Climate Data Operators
+# Processing of NetCDF Data with the Climate Data Operators
 
 ## Introduction
 
