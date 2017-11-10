@@ -1,5 +1,5 @@
-# Stanford Parser
+## Stanford Parser
 Description
 
-# NLTK Part-of-speech tagger
+## NLTK Part-Of-Speech Tagger
 Description
