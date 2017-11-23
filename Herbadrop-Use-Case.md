@@ -65,9 +65,10 @@ For the community point of view, every operations are under control and are
 reproductible.
 
 For the service provider point of view, the service is generic, there is no user
-specific tools and libraries to install for every use case. This has an impact on
-cost and security issues.
-However, one important requirement for accepting the GEF is security.
+specific tools and libraries to install for every use case.
+This has a positive impact on operational cost.
+
+However, another important requirement for accepting the GEF is security.
 Even if discussions with security experts are promizing since the docker technology
 has made tremendous improvement, there are still reticences to deploy such solutions in a production environment. Hopefully, the GEF approach will offer more security guaranties than
 installing specific tools.
