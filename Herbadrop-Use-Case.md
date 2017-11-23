@@ -55,3 +55,19 @@ A new partner, the Botanic Garden of MEISE, Belgium, joined the consortium durin
 The herbarium of Botanic Garden Meise houses around 4 million specimens. The Vascular Plant
 Herbarium contains three main collections: the General Herbarium with more than one million specimens; the Belgian Herbarium with about 200,000 specimens; and the African Herbarium comprising at least one million specimens
 (of which over half are from central Africa). The 800,000 specimens in the Cryptogam Herbarium consist of mosses, lichens, algae, fungi and myxomycetes.
+
+
+## Conditions for acceptation
+They are a number of benefits that contributes to the acceptation of GEF by both
+communities and service provider.
+
+For the community point of view, every operations are under control and are
+reproductible.
+
+For the service provider point of view, the service is generic, there is no user
+specific tools and libraries to install for every use case. This has an impact on
+cost and security issues.
+However, one important requirement for accepting the GEF is security.
+Even if discussions with security experts are promizing since the docker technology
+has made tremendous improvement, there are still reticences to deploy such solutions in a production environment. Hopefully, the GEF approach will offer more security guaranties than
+installing specific tools.
