@@ -1,4 +1,13 @@
 ## Introduction
+
+GEF has been identified for the Herbadrop Data Pilot for improving the
+data workflow by linking the data infrastructure and the HPC infrastructure.
+One important aspect of the pilot is the analysis of
+the data quality of the ingested herbaria. The main requirement
+is that operations must be strictly reproductible independently of the
+computing infrastructure used. For that the GEF is a suitable approach
+for creating images of the overall processes, tools and libraries.
+
 ### Background
 For several centuries, Natural History Collection (NHC) institutes (i.e. museums and botanical garden) accross the world have been responsible for preserving the physical copies of herbaria. These herbaria are collections of plants sticked on a sheet with annotations that describe a given specimen. Each herbarium specimen has been collected, carefully prepared and annotated by botanists.
 
