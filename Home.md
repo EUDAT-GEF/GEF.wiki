@@ -1,6 +1,6 @@
 ![line](https://github.com/EUDAT-GEF/GEF/blob/master/webui/app/images/color-line.jpg?raw=true)
 
-## GEF Use Case Example Services
+## GEF Use Cases Example Services
 
 If you want to find our more about existing GEF Services, you have come to the right place!
 
