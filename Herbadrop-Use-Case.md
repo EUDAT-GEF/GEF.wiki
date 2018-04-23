@@ -1,4 +1,4 @@
-# Optical character recognition of herbaria specimen
+# Optical character recognition on images of herbaria specimen
 
 ## Introduction
 
