@@ -2,7 +2,7 @@
 
 ## Introduction
 
-GEF has been identified for the Herbadrop Data Pilot for improving the
+GEF has been identified for the EUDAT Herbadrop Data Pilot for improving the
 data workflow by linking the data infrastructure and the HPC infrastructure.
 One important aspect of the pilot is the analysis of
 the data quality of the ingested herbaria. The main requirement
