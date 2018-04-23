@@ -8,3 +8,7 @@ There are at least two demo services shipped together with the GEF (Stanford syn
 
 ### NLTK Part-Of-Speech Tagger
 [NLTK](http://www.nltk.org) Part-Of-Speech Tagger is another example of a containerised open source tool. NLTK is considered to be one of the most popular (especially in education) NLP libraries. It is essentially a collection of parsers, tokenizers, stemmers, corpora, etc. The NLTK-based GEF service exploits only a part of speech tagger (averaged perceptron tagger) for English to augment an input text with part-of-speech information (by adding one POS-tag per token). The service accepts two inputs (a text file with the *.txt extension and a string containing some text), the results are saved in a CSV table which can be downloaded from an output volume, information about the status is printed in the terminal window.
+
+### Dockerfiles and Execution Scripts
+
+The Dockerfile for the Standford Parser example can be found at https://github.com/EUDAT-GEF/GEF/blob/master/services/stanford-parser/Dockerfile. It requires no separate execution script because the Dockerfile downloads this script into the GEF Service at build time. But the Dockerfile for the NLRK example found at https://github.com/EUDAT-GEF/GEF/blob/master/services/nltk/Dockerfile needs a separate execution script. This script can be found at https://github.com/EUDAT-GEF/GEF/blob/master/services/nltk/posTagger.py.
