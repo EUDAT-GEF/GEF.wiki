@@ -20,7 +20,7 @@ The application works with seismological waveform data in [MiniSEED](www.fdsn.or
 -	PIDs pointing to datasets available in the EUDAT CDI
 URLs pointing to datasets in B2DROP    
 
-## Dockerfile and Execution Scripts
+## Dockerfile and Execution Script
 
 The associated Dockerfile can be found at https://github.com/EUDAT-GEF/GEF/blob/master/services/waveform-metadata-demo/Dockerfile. The execution script run inside is stored at https://github.com/EUDAT-GEF/GEF/blob/master/services/waveform-metadata-demo/collector.py.
 
