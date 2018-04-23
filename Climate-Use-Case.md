@@ -23,7 +23,7 @@ Since this post-processing job is to serve as an example for employing the CDOs 
 The data set is comprised of an archive of NetCDF files and has been uploaded to the B2SHARE training instance. The corresponding B2SHARE record is available at https://trng-b2share.eudat.eu/records/53a8517a55e4449ca5c0dbc6acc0b37e. 
 And the direct link to the archived data set is https://trng-b2share.eudat.eu/api/files/9bd0a681-d93f-46f9-8b37-c67e6edee571/rico_gcss_out_xy_lwp_15ts.tar.
 
-## Dockerfile and execution script
+## Dockerfile and Execution Script
 
 This example service was implemented in the form of a Dockerfile found at https://github.com/EUDAT-GEF/GEF/blob/master/services/cdo_demo/Dockerfile. Along with it comes the following execution script https://github.com/EUDAT-GEF/GEF/blob/master/services/cdo_demo/cdo_gather_lwp.sh.
 
