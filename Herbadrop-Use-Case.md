@@ -1,3 +1,5 @@
+# Optical character recognition of herbaria specimen
+
 ## Introduction
 
 GEF has been identified for the Herbadrop Data Pilot for improving the
